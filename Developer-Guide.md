@@ -1,7 +1,7 @@
-The namespace of `libQtShadowsocks` is shortened as `QSS`, which stands for **Q**t**S**hadow**S**ocks respectively.
+The namespace of `libQtShadowsocks` is shortened as `QSS`, which stands for **Q**t**S**hadow**S**ocks.
 
-You can subclass `Controller` to write your own controller classes. While the recommended way to utilise this library is to use `Controller` directly. `Controller` can be used either as `local` or `server` controller.
+The easiest and also the most recommended way to utilise this library is to use `Controller` directly. `Controller` can be used either in `local` or `server` mode, which corresponds to local-side and server-side respectively.
 
 The sub-project `shadowsocks-libqss` is used as a demonstration to show you how to use `libQtShadowsocks`.
 
-Do bear in mind that all dependencies of `libQtShadowsocks` will be passed to your project as well. That is, including `QtCore`, `QtNetwork`, and `Botan`.
+Do bear in mind that all dependencies of `libQtShadowsocks` will be passed to your project, which includes `QtCore`, `QtNetwork`, and `Botan`.
