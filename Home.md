@@ -3,6 +3,7 @@
 - [Compiling](https://github.com/librehat/libQtShadowsocks/wiki/Compiling)
 - [Developer Guide](https://github.com/librehat/libQtShadowsocks/wiki/Developer-Guide) (How to use this library)
 - [User Guide](https://github.com/librehat/libQtShadowsocks/blob/master/shadowsocks-libqss/README.md) (The subproject `shadowsocks-libqss`)
+- [Encryption Method Speed Comparison](https://github.com/librehat/libQtShadowsocks/wiki/Comparison-of-Encryption-Methods'-Speed)
 
 ##中文
 libQtShadowsocks是用C++语言和Qt框架写成的Shadowsocks库，主要目的就是为了方便开发者编写图形化前端和各类二次开发。
