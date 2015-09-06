@@ -2,7 +2,7 @@
 
 Need Windows Vista or later.
 
-Prebuilt client `shadowsocks-libqss` are provided in [release](https://github.com/librehat/libQtShadowsocks/releases).
+Prebuilt binaries of `shadowsocks-libqss` are provided in [release](https://github.com/librehat/libQtShadowsocks/releases).
 
 No prebuilt libraries are provided for Windows because of various compilers, Qt and Botan library versions.
 
