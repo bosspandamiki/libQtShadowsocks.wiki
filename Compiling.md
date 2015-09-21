@@ -1,7 +1,7 @@
 Dependencies
 ============
 
-- Qt 5 >= 5.0 (`qt5-qtbase-devel` and `qt5-qttools` in Fedora, `qtbase5-dev` and `qt5-qmake` in Debian/Ubuntu)
+- Qt 5 >= 5.2 (`qt5-qtbase-devel` and `qt5-qttools` in Fedora, `qtbase5-dev` and `qt5-qmake` in Debian/Ubuntu)
 - Botan >= 1.10 (`botan-devel` in Fedora, `libbotan1.10-dev` in Debian/Ubuntu)
 - A C++ Compiler that supports C++11 features (i.e. GCC >= 4.7)
 
