@@ -1,6 +1,6 @@
 ##Microsoft Windows##
 
-Need Windows Vista or later.
+Windows XP or later.
 
 Prebuilt binaries of `shadowsocks-libqss` are provided in [release](https://github.com/librehat/libQtShadowsocks/releases).
 
