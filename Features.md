@@ -13,4 +13,5 @@
 |One-time Authentication|Y\*\*|
 
 \*: All cihpers stated in [Shadowsocks - Cipher](http://shadowsocks.org/en/spec/cipher.html)
+
 \*\*: Supported in master branch but not released yet.
