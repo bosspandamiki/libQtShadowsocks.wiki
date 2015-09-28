@@ -1,6 +1,6 @@
 |Feature Name|Supported|
 |------------|---------|
-|All Ciphers|Y|
+|All Ciphers\*|Y|
 |TCP Proxy|Y|
 |UDP Proxy|Y|
 |UDP Associate|Y|
@@ -10,7 +10,7 @@
 |User Management|N|
 |PAC|N|
 |Multi-profile Balance|N|
-|One-time Authentication|Y\*|
+|One-time Authentication|Y\*\*|
 
-
-\*: Supported in master branch but not released yet.
+\*: All cihpers stated in [Shadowsocks - Cipher](http://shadowsocks.org/en/spec/cipher.html)
+\*\*: Supported in master branch but not released yet.
