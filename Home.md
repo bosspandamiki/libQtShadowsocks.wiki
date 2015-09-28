@@ -1,4 +1,5 @@
 #libQtShadowsocks#
+- [Features](https://github.com/librehat/libQtShadowsocks/wiki/Features)
 - [Installation](https://github.com/librehat/libQtShadowsocks/wiki/Installation)
 - [Compiling](https://github.com/librehat/libQtShadowsocks/wiki/Compiling)
 - [Developer Guide](https://github.com/librehat/libQtShadowsocks/wiki/Developer-Guide) (How to use this library)
