@@ -2,7 +2,7 @@
 
 Windows XP or later.
 
-Prebuilt binaries of `shadowsocks-libqss` are provided in [release](https://github.com/librehat/libQtShadowsocks/releases).
+You can download prebuilt binaries of `shadowsocks-libqss` [here](https://www.amazon.com/clouddrive/share/zuTHXXH3DnLiRkbrqUXZPmKOGxddvGVmBgCLbfmqrxm?ref_=cd_ph_share_link_copy).
 
 No prebuilt libraries are provided for Windows because of various compilers, Qt and Botan library versions.
 
