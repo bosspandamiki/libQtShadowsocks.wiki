@@ -1,4 +1,4 @@
-Results are pasted here as references. Please be aware that different machines may have different results, especially if the CPU chip has specific registers.
+Results are pasted here as references. Please be aware that different machines may have different results, especially if the CPU chip has special instructions.
 
 ##x86
 ###Intel Core i7-6500U
