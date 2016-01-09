@@ -1,13 +1,76 @@
 Results are pasted here as references. Please be aware that different machines may have different results, especially if the CPU chip has specific registers.
 
 ##x86
+###Intel Core i7-6500U
+Device: Lenovo YOGA700-14
+```
+Encrypt Method      : AES-128-CFB
+Datagram size       : 100MB
+Time used to encrypt: 639ms
+
+Encrypt Method      : AES-192-CFB
+Datagram size       : 100MB
+Time used to encrypt: 693ms
+
+Encrypt Method      : AES-256-CFB
+Datagram size       : 100MB
+Time used to encrypt: 764ms
+
+Encrypt Method      : BF-CFB
+Datagram size       : 100MB
+Time used to encrypt: 1103ms
+
+Encrypt Method      : Camellia-128-CFB
+Datagram size       : 100MB
+Time used to encrypt: 1038ms
+
+Encrypt Method      : Camellia-192-CFB
+Datagram size       : 100MB
+Time used to encrypt: 1261ms
+
+Encrypt Method      : Camellia-256-CFB
+Datagram size       : 100MB
+Time used to encrypt: 1266ms
+
+Encrypt Method      : CAST5-CFB
+Datagram size       : 100MB
+Time used to encrypt: 1213ms
+
+Encrypt Method      : ChaCha20
+Datagram size       : 100MB
+Time used to encrypt: 307ms
+
+Encrypt Method      : DES-CFB
+Datagram size       : 100MB
+Time used to encrypt: 1613ms
+
+Encrypt Method      : IDEA-CFB
+Datagram size       : 100MB
+Time used to encrypt: 2066ms
+
+Encrypt Method      : RC2-CFB
+Datagram size       : 100MB
+Time used to encrypt: 2214ms
+
+Encrypt Method      : RC4-MD5
+Datagram size       : 100MB
+Time used to encrypt: 551ms
+
+Encrypt Method      : Salsa20
+Datagram size       : 100MB
+Time used to encrypt: 263ms
+
+Encrypt Method      : SEED-CFB
+Datagram size       : 100MB
+Time used to encrypt: 1521ms
+
+Encrypt Method      : Serpent-CFB
+Datagram size       : 100MB
+Time used to encrypt: 1444ms
+```
 ###AMD Phenom II X4 N930
 Device: Lenovo-Z465
 ```
-Encrypt Method      : TABLE
-Datagram size       : 100MB
-Time used to encrypt: 1016ms
-
 Encrypt Method      : AES-128-CFB
 Datagram size       : 100MB
 Time used to encrypt: 1860ms
@@ -81,10 +144,6 @@ Time used to encrypt: 2875ms
 ###Samsung Exynos 4412 Prime
 Device: ODROID-U3
 ```
-Encrypt Method      : TABLE
-Datagram size       : 100MB
-Time used to encrypt: 1602ms
-
 Encrypt Method      : AES-128-CFB
 Datagram size       : 100MB
 Time used to encrypt: 3837ms
