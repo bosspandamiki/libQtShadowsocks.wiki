@@ -8,7 +8,7 @@ No prebuilt libraries are provided for Windows because of various compilers, Qt 
 
 ##Fedora/Red Hat Enterprise Linux/CentOS##
 
-Requirement: Fedora >= 21 or Red Hat Enterprise Linux >= 7
+Requirement: Fedora >= 22 or Red Hat Enterprise Linux >= 7
 
 You can install this library and the client via [librehat/shadowsocks project in Copr](http://copr.fedoraproject.org/coprs/librehat/shadowsocks/).
 
