@@ -23,7 +23,7 @@ The above procedures will compile and install both `libQtShadowsocks` and `shado
 ### Building on Mac OS X ###
 
 #### Requirements ####
-- XCode & Command Line Tools
+- Xcode & Command Line Tools
 - [Homebrew](https://brew.sh/)
 
 #### Setup Environment ####
