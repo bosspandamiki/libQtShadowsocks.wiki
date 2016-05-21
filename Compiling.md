@@ -30,7 +30,7 @@ The above procedures will compile and install both `libQtShadowsocks` and `shado
 Install Qt and other dependencies if you don't have them installed.
 ```bash
 brew update
-brew install qt5 libqrencode zbar botan
+brew install qt5 botan
 # link qmake
 ln -s /usr/local/opt/qt5/bin/qmake /usr/local/bin/qmake
 ```
