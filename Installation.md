@@ -1,6 +1,6 @@
 ##Microsoft Windows##
 
-Windows XP or later. Check releases page for prebuilt binaries.
+Pre-built binaries are provided for 64-bit Windows (Requires Vista or later version). The project supports Windows XP but you'll have to build it yourself.
 
 No prebuilt libraries are provided for Windows because of various compilers, Qt and Botan library versions.
 
