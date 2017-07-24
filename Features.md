@@ -12,4 +12,4 @@
 |Multi-profile Balance|N|
 |One-time Authentication|Y|
 
-\*: All stream cihpers stated in [Shadowsocks - Cipher](http://shadowsocks.org/en/spec/Stream-Ciphers.html)
+\*: All stream ciphers stated in [Shadowsocks - Cipher](http://shadowsocks.org/en/spec/Stream-Ciphers.html)
