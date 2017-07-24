@@ -1,7 +1,7 @@
 Results are pasted here as references. Please be aware that different machines may have different results, especially if the CPU chip has special instructions.
 
-##x86
-###Intel Core i7-6500U
+## x86
+### Intel Core i7-6500U
 Device: Lenovo YOGA700-14
 ```
 Encrypt Method      : AES-128-CFB
@@ -68,7 +68,7 @@ Encrypt Method      : Serpent-CFB
 Datagram size       : 100MB
 Time used to encrypt: 1444ms
 ```
-###AMD Phenom II X4 N930
+### AMD Phenom II X4 N930
 Device: Lenovo-Z465
 ```
 Encrypt Method      : AES-128-CFB
@@ -140,8 +140,8 @@ Datagram size       : 100MB
 Time used to encrypt: 2875ms
 ```
 
-##ARM
-###Samsung Exynos 4412 Prime
+## ARM
+### Samsung Exynos 4412 Prime
 Device: ODROID-U3
 ```
 Encrypt Method      : AES-128-CFB
