@@ -1,20 +1,20 @@
 Dependencies
 ============
 
-- Qt >= 5.2 (`qt5-qtbase-devel` and `qt5-qttools` in Fedora, `qtbase5-dev` and `qt5-qmake` in Debian/Ubuntu)
+- Qt >= 5.2 (`qt5-qtbase-devel` and `cmake` in Fedora, `qtbase5-dev` and `cmake` in Debian/Ubuntu)
 - Botan >= 1.10 (`botan-devel` in Fedora, `libbotan1.10-dev` in Debian/Ubuntu)
-- A C++ Compiler that supports C++11 features (i.e. GCC >= 4.7)
+- A C++ Compiler that supports C++11 features (i.e. GCC >= 4.8)
 
 Building
 ========
 
 ### Building on GNU/Linux ###
 
-1. Download and extract the latest source code tarball from [release](https://github.com/librehat/libQtShadowsocks/releases) (**DON'T** use `master` branch code in production environment beacause it's always under development)
-2. Run `qmake` to generate `Makefile`. By default, the `INSTALL_PREFIX` is `/usr`, and `BOTAN_VER` is `"1.10"`. If you want to install it to different location, or use a different version of Botan library, i.e. install to `/usr/local` and use Botan-2, then you need to run command `qmake INSTALL_PREFIX=/usr/local BOTAN_VER="2"`. If your distribution (i.e. Fedora) requires library installed into `/usr/lib64` on 64-bit system instead of `/usr/lib`, you have to add an extra argument `DEFINES+="LIB64"` to `qmake` command.
-3. At last, compile and install it:
-```
-make
+Download and extract the latest source code tarball from [release](https://github.com/librehat/libQtShadowsocks/releases) (**DON'T** use `master` branch code in production environment beacause it's always under development. You may be able to use `stable` branch if you wish so)
+```bash
+mkdir build && cd build
+cmake .. -DCMAKE_INSTALL_PREFIX=/usr
+make -j
 sudo make install
 ```
 
@@ -31,12 +31,11 @@ Install Qt and other dependencies if you don't have them installed.
 ```bash
 brew update
 brew install qt5 botan
-# link qmake
-ln -s /usr/local/opt/qt5/bin/qmake /usr/local/bin/qmake
 ```
 #### libQtShadowsocks Installation ####
 ```bash
-qmake INSTALL_PREFIX=/usr/local
+mkdir build && cd build
+cmake .. -DCMAKE_INSTALL_PREFIX=/usr/local
 make all
 make install
 ```
