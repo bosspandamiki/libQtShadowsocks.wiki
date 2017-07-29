@@ -19,7 +19,7 @@ For Ubuntu users, please use [PPA](https://code.launchpad.net/~hzwhuang/+archive
 For Debian and other Debian-based distributions, build deb packages via commands below:
 
 ```bash
-sudo apt-get install qt5-qmake qtbase5-dev libbotan1.10-dev #skip this part if you've already installed these packages
+sudo apt-get install cmake qtbase5-dev libbotan1.10-dev #skip this part if you've already installed these packages
 dpkg-buildpackage -uc -us -b
 ```
 
