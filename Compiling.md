@@ -1,7 +1,7 @@
 Dependencies
 ============
 
-- Qt >= 5.2 (`qt5-qtbase-devel` and `cmake` in Fedora, `qtbase5-dev` and `cmake` in Debian/Ubuntu)
+- Qt >= 5.5 (`qt5-qtbase-devel` and `cmake` in Fedora, `qtbase5-dev` and `cmake` in Debian/Ubuntu)
 - Botan-1.10 (`botan-devel` in Fedora, `libbotan1.10-dev` in Debian/Ubuntu)
   - Or Botan-2 >= 2.2.0
 - CMake >= 3.1
