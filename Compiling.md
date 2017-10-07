@@ -3,9 +3,9 @@ Dependencies
 
 - Qt >= 5.5 (`qt5-qtbase-devel` and `cmake` in Fedora, `qtbase5-dev` and `cmake` in Debian/Ubuntu)
 - Botan-1.10 (`botan-devel` in Fedora, `libbotan1.10-dev` in Debian/Ubuntu)
-  - Or Botan-2 >= 2.2.0
+  - Or Botan-2 >= 2.3.0
 - CMake >= 3.1
-- A C++ Compiler that supports C++11 features (i.e. GCC >= 4.8)
+- A C++ Compiler that supports C++14 features (i.e. GCC >= 5.0)
 
 Building
 ========
