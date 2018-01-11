@@ -45,7 +45,7 @@ make install
 
 ```bash
 mkdir build && cd build
-cmake .. -DUSE_BOTAN2=ON -DCMAKE_INSTALL_PREFIX=/mingw64
+cmake -G "MSYS Makefiles" .. -DUSE_BOTAN2=ON -DCMAKE_INSTALL_PREFIX=/mingw64
 make -j4
 make install
 ```
